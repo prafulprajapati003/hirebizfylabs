@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Stack Web Developer - Bizfy Labs</title>
+    <meta name="description"
+        content="Join Bizfy Labs as a Full Stack Web Developer and help build the future of AI-powered hiring.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Bizfy<span style="color:#6366f1;">Labs</span></div>
+            <div class="nav-links">
+                <a href="#overview">Overview</a>
+                <a href="#role">Role</a>
+                <a href="#skills">Skills</a>
+                <a href="#apply">Apply Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Full Stack Developer</h2>
+            <p class="hero-subtitle">Build the AI hiring platform that's transforming how the world recruits. Join a
+                fast-moving team obsessed with beautiful, scalable systems.</p>
+
+            <div>
+                <a href="#apply" class="btn btn-primary">Apply Now</a>
+                <a href="#role" class="btn btn-secondary">Learn More</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Role -->
+    <section id="role" class="section">
+        <div class="container">
+            <h2>Job Description</h2>
+            <div class="glass" style="max-width:1080px; margin:0 auto; text-align:left;">
+                <p class="role-copy" style="font-size:1.08rem; margin-bottom:1rem;">We are looking for a highly
+                    skilled computer programmer who is comfortable with both front and back end programming. Full stack
+                    developers are responsible for developing and designing front end web architecture, ensuring the
+                    responsiveness of applications, and working alongside graphic designers for web design features,
+                    among other duties.</p>
+
+                <p>Full stack developers will be required to see out a project from conception to final product,
+                    requiring good organizational skills and attention to detail.
+
+                </p>
+                <div class="job-grid">
+                    <article class="glass job-card">
+                        <h3>Responsibilities</h3>
+                        <ul>
+                            <li>Developing front end website architecture.</li>
+                            <li>Designing user interactions on web pages.</li>
+                            <li>Developing back-end website applications.</li>
+                            <li>Creating servers and databases for functionality.</li>
+                            <li>Ensuring cross-platform optimization for mobile phones.</li>
+                            <li>Ensuring responsiveness of applications.</li>
+                            <li>Working alongside graphic designers for web design features.</li>
+                            <li>Seeing through a project from conception to finished product.</li>
+                            <li>Designing and developing APIs.</li>
+                            <li>Meeting both technical and consumer needs.</li>
+                            <li>Staying abreast of developments in web applications and programming languages.</li>
+                        </ul>
+                    </article>
+                    <article class="glass job-card">
+                        <h3>Requirements</h3>
+                        <ul>
+                            <li>Degree in computer science or related field.</li>
+                            <li>Strong organizational and project management skills.</li>
+                            <li>Strong knowledge of data structures and algorithms.</li>    
+                            <li>Strong knowledge of Agile methodologies.</li>
+                            <li>Proficiency with fundamental front-end languages such as HTML, CSS, and JavaScript.</li>
+                            <li>Familiarity with JavaScript frameworks such as Angular JS, React.</li>
+                            <li>Proficiency with any one server-side languages such as Python, Ruby, Java, PHP, and
+                                .Net.</li>
+                            <li>Familiarity with database technology such as MySQL, Oracle, and MongoDB.</li>
+                            <li>Excellent verbal communication skills.</li>
+                            <li>Good problem-solving skills.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2>Tech Stack</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div class="glass"><strong>Frontend</strong><br>HTML, CSS, JavaScript, React, Next.js, TypeScript,
+                    Tailwind</div>
+                <div class="glass"><strong>Backend & APIs</strong><br>Node.js, Python, REST APIs, GraphQL, Java, Ruby,
+                    PHP, .NET</div>
+                <div class="glass"><strong>Data & Cloud</strong><br>PostgreSQL, MySQL, Oracle, Redis, AWS, Docker,
+                    Kubernetes,
+                    GitHub Actions</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section id="apply" class="section">
+        <div class="container">
+            <h2>Apply for this Position</h2>
+            <form id="apply-form" class="glass">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Portfolio / LinkedIn</label>
+                    <input type="url" id="portfolio" placeholder="https://">
+                </div>
+                <div class="form-group">
+                    <label>Resume (PDF / DOCX)</label>
+                    <input type="file" id="resume" accept=".pdf,.doc,.docx" required>
+                </div>
+                <div class="form-group">
+                    <label>Years of Experience</label>
+                    <select id="experience" required>
+                        <option value="">Select...</option>
+                        <option value="0-1">0–1 years</option>
+                        <option value="1-3">1–3 years</option>
+                        <option value="3-5">3–5 years</option>
+                        <option value="5-8">5–8 years</option>
+                        <option value="8+">8+ years</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Why do you want to join Bizfy Labs?</label>
+                    <textarea id="message" rows="5" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width:100%; padding:18px; font-size:1.1rem;">Submit
+                    Application</button>
+
+                <div id="success-message" class="success-message">
+                    ✅ Application received! We'll contact you shortly.
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Bizfy Labs • Building the future of intelligent hiring</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
